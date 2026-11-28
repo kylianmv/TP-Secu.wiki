@@ -34,6 +34,21 @@
 | 8 | `ACME{qr_code_scanne}` | `files/qr.png` | Lecture du QR code avec `zbarimg` |
 | 9 | `ACME{zoom_sur_le_post_it}` | `files/equipe-2024.jpg` | Zoom visuel sur le post-it jaune du tableau blanc |
 
+## Screenshots
+
+<img width="811" height="195" alt="Capture d&#39;écran 2026-11-18 141644" src="https://github.com/user-attachments/assets/2d3b8171-e943-4017-944a-a6b1da21ab1c" />
+<img width="806" height="422" alt="Capture d&#39;écran 2026-11-18 144602" src="https://github.com/user-attachments/assets/d3b76867-b389-4234-a01a-539e80a0662b" />
+<img width="809" height="491" alt="Capture d&#39;écran 2026-11-18 141146" src="https://github.com/user-attachments/assets/a0ab3534-d119-45c6-9fba-c7fa08bc6c1a" />
+<img width="661" height="221" alt="Capture d&#39;écran 2026-11-18 141436" src="https://github.com/user-attachments/assets/71b8842f-7ce3-4baa-aede-62f94259b9fa" />
+<img width="797" height="431" alt="Capture d&#39;écran 2026-11-18 145029" src="https://github.com/user-attachments/assets/24d1ab31-c27f-4b7a-b895-7e0b9b268dd8" />
+<img width="813" height="289" alt="Capture d&#39;écran 2026-11-18 145246" src="https://github.com/user-attachments/assets/2c01a4a8-dfce-4dca-a9d3-4f91ba8d80c1" />
+<img width="807" height="537" alt="Capture d&#39;écran 2026-11-18 145537" src="https://github.com/user-attachments/assets/1e491441-d64c-4747-8d48-d1247f620795" />
+<img width="806" height="491" alt="Capture d&#39;écran 2026-11-18 150026" src="https://github.com/user-attachments/assets/b4d7154a-eac1-422a-b237-6e57f7bb6cd3" />
+<img width="517" height="496" alt="Capture d&#39;écran 2026-11-18 150040" src="https://github.com/user-attachments/assets/35ecb1f5-cf74-4033-90aa-ceb0b9a4a512" />
+<img width="475" height="488" alt="Capture d&#39;écran 2026-11-18 150350" src="https://github.com/user-attachments/assets/7f6fc66b-1888-4d7d-9641-23401d4bc08f" />
+
+
+
 ## Le profil de la cible
 
 | Question du fraudeur | Réponse | Source |
@@ -48,15 +63,15 @@
 ## Le phishing kit (mission 6)
 
 * **Ce qui trahissait le faux portail :** l'URL dans la barre d'adresse (`http://127.0.0.1` au lieu de l'adresse légitime `http://localhost:8080/webmail.html`) ainsi que l'absence de connexion chiffrée HTTPS/certificat valide.
-* **Pourquoi la MFA protège :** même si l'attaquant récupère le couple identifiant/mot de passe sur la fausse page, il ne peut pas se connecter sans le second facteur (code temporaire, application d'authentification ou clé FIDO2/WebAuthn).
+* **Pourquoi la MFA protège :** même si l'attaquant récupère le couple identifiant/mot de passe sur la fausse page, il ne peut pas se connecter sans le second facteur.
 * **Pourquoi un gestionnaire de mots de passe protège :** il associe chaque mot de passe à un nom de domaine précis et refuse de remplir automatiquement les champs sur un domaine différent ou une adresse IP inconnue (comme `127.0.0.1`), ce qui alerte immédiatement l'utilisateur.
 
-## Recommandations pour ACME (3, dont une anti-phishing)
+## Recommandations pour ACME
 
-1. **Nettoyage des métadonnées et durcissement web :** nettoyer systématiquement les photos et documents avant publication avec un outil comme `mat2` (pour supprimer GPS et noms de comptes), désactiver l'autoindex de `/files/`, supprimer les sauvegardes (`/interne-old/`) et les commentaires HTML avant mise en production.
-2. **Hygiène informationnelle et physique :** ne plus publier publiquement l'agenda précis du CEO ni les jours de traitement des factures, et vérifier les photos avant publication (aucun post-it ou mot de passe visible).
-3. **Protection contre le phishing et la fraude au CEO :** activer la double authentification (MFA) sur le webmail et le VPN, supprimer les mots de passe partagés, déployer un gestionnaire de mots de passe et imposer une double validation hors-bande (ex. : contre-appel téléphonique) pour tout virement urgent ou inhabituel.
+1. **Nettoyage des métadonnées et durcissement web :** nettoyer systématiquement les photos et documents avant publication, désactiver l'autoindex de `/files/`, supprimer les sauvegardes et les commentaires HTML avant mise en production.
+2. **Hygiène informationnelle et physique :** ne plus publier publiquement l'agenda précis du CEO ni les jours de traitement des factures, et vérifier les photos avant publication.
+3. **Protection contre le phishing et la fraude au CEO :** activer la double authentification sur le webmail et le VPN, supprimer les mots de passe partagés, déployer un gestionnaire de mots de passe et imposer une double validation hors-bande pour tout virement urgent ou inhabituel.
 
 ## Une action pour moi
 
-Activer la double authentification (MFA) sur mes comptes sensibles, utiliser un gestionnaire de mots de passe pour éviter la réutilisation d'identifiants, et nettoyer mes anciens comptes oubliés repérés lors de la mise en bouche.
+Activer la double authentification sur mes comptes sensibles, utiliser un gestionnaire de mots de passe pour éviter la réutilisation d'identifiants, et nettoyer mes anciens comptes oubliés repérés lors de la mise en bouche.
