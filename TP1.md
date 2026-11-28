@@ -60,7 +60,7 @@
 | Quels détails internes rendront mon message crédible ? | 1. La migration VPN en cours menée par Sophie Maes et son équipe. 2. Le nom de l'admin système M. Vandenberghe ou l'utilisation de Word/Mac en interne. | `blog.html`, `/interne-old/index.html`, `procedure-vpn.docx` |
 | Par quel portail l'employé se connecte-t-il ? | `webmail.html` (mêmes identifiants que Windows/VPN, sans MFA) | `/interne-old/index.html` |
 
-## Le phishing kit (mission 6)
+## Le phishing kit
 
 * **Ce qui trahissait le faux portail :** l'URL dans la barre d'adresse (`http://127.0.0.1` au lieu de l'adresse légitime `http://localhost:8080/webmail.html`) ainsi que l'absence de connexion chiffrée HTTPS/certificat valide.
 * **Pourquoi la MFA protège :** même si l'attaquant récupère le couple identifiant/mot de passe sur la fausse page, il ne peut pas se connecter sans le second facteur.
