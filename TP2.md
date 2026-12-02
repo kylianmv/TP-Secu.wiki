@@ -47,3 +47,13 @@ Vérifier ensuite via les tests refusés/filtrés et la validation des usages l�
 - Sorties Nmap : `~/tp2-traces/scan-dmz.txt`, `~/tp2-traces/scan-lan.txt`, `~/tp2-traces/scan-redis.txt`.
 - PCAP et paquet commenté : `~/tp2-traces/reseau.pcapng` (paquets SNMPv2c sur `161/udp` avec la communauté `public` en clair et scan SYN `445/tcp` capturés sur `br-665125e7dc3a`).
 - Preuve pour Moodle : capture d'écran avec `echo "TP2 HE202475"` + la commande exécutée + une phrase d'explication.
+
+## Captures d'écran
+<img width="809" height="107" alt="Capture d&#39;écran 2026-12-02 182303" src="https://github.com/user-attachments/assets/558b7653-12f2-44c3-b0e2-7b3e80bd53fe" />
+<img width="407" height="197" alt="Capture d&#39;écran 2026-12-02 181930" src="https://github.com/user-attachments/assets/3894145c-c246-4f18-ad04-b5217064c379" />
+<img width="280" height="413" alt="Capture d&#39;écran 2026-12-02 182211" src="https://github.com/user-attachments/assets/fede25f5-8188-45b9-a67c-02e197664b8d" />
+<img width="522" height="443" alt="Capture d&#39;écran 2026-12-02 182241" src="https://github.com/user-attachments/assets/0c7a5825-1ee4-4640-9cb0-5eea43819805" />
+<img width="566" height="78" alt="Capture d&#39;écran 2026-12-02 182540" src="https://github.com/user-attachments/assets/4bc42230-bad1-45ed-b6db-912ddfa44d19" />
+<img width="359" height="276" alt="Capture d&#39;écran 2026-12-02 184315" src="https://github.com/user-attachments/assets/926b125f-702c-4400-a09d-89b7b9bcdf03" />
+<img width="284" height="194" alt="Capture d&#39;écran 2026-12-02 184343" src="https://github.com/user-attachments/assets/cbee2904-46d3-4d36-996b-1d837449ddfc" />
+<img width="504" height="164" alt="image" src="https://github.com/user-attachments/assets/8f2f9de5-c95f-419c-a27a-5837f950e1ae" />
