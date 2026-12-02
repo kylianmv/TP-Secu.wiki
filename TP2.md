@@ -1,7 +1,7 @@
 # TP2 — Fiche de surface d'attaque d'ACME
 
-Nom / identifiant : Kylian Mostin-Vanderplanck
-Date : 2026-02-12
+Nom : Kylian Mostin-Vanderplanck     
+Date : 2026-02-12     
 Position d'observation : Kali, hôte des deux réseaux Docker du labo.
 
 ## Carte observée
