@@ -132,7 +132,6 @@ Escalade SUID | Least privilege (retrait des bits SUID superflus), audit réguli
 <h3>À retenir</h3>
 <p>Le fil conducteur du TP : <strong>un service exposé compromis n'est jamais un point final, mais un point de départ</strong>. Dès qu'une machine a un pied sur plusieurs réseaux, sa compromission efface la segmentation censée les séparer. Chaque étape suivante (SSH faible, SUID mal configuré, service interne sans authentification) n'a été possible que parce que le principe de <strong>défense en profondeur</strong> manquait à au moins un endroit : patcher le service exposé, segmenter réellement le réseau, durcir l'authentification interne, et appliquer le moindre privilège sur chaque binaire sensible.</p>
 <hr>
-<p><em>TP réalisé dans le cadre du cours de Sécurité de l'informatique — labo Docker à deux réseaux isolés, aucune machine ni identifiant réel.</em></p></body></html><!--EndFragment-->
 </body>
 </html># TP6 · Exploitation, post-exploitation — entrer, pivoter, monter root
 
